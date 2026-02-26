@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Glossary Grocery Shop</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+        }
+
+        header {
+            background: linear-gradient(135deg, #4CAF50, #2e7d32);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        header p {
+            margin-top: 10px;
+        }
+
+        header h3 {
+            margin-top: 15px;
+            background: white;
+            color: #2e7d32;
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 20px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .product-card img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .product-card p {
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #4CAF50;
+        }
+
+        .product-card button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .product-card button:hover {
+            background: #2e7d32;
+        }
+
+        .contact {
+            background: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .contact h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            color: white;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .email { background: #ff5252; }
+        .whatsapp { background: #25D366; }
+        .instagram { background: #E1306C; }
+
+        .btn:hover {
+            opacity: 0.8;
+        }
+
+        footer {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Grocery Store</h1>
+    <p>Your Favorite Online Grocery Shop</p>
+    <h3>Order Now</h3>
+</header>
+
+<section class="products">
+
+    <div class="product-card">
+        <img src="milk.jpg" alt="Milk">
+        <p>$2.50</p>
+        <button>Order Now</button>
+        <p>Milk</p>
+    </div>
+
+    <div class="product-card">
+        <img src="sugar.webp" alt="Sugar">
+        <p>$1.80</p>
+        <button>Order Now</button>
+        <p>Sugar</p>
+    </div>
+
+    <div class="product-card">
+        <img src="egg.webp" alt="Eggs">
+        <p>$3.20</p>
+        <button>Order Now</button>
+        <p>Egg</p>
+    </div>
+
+    <div class="product-card">
+        <img src="meat.webp" alt="Meat">
+        <p>$6.00</p>
+        <button>Order Now</button>
+        <p>Meat</p>
+    </div>
+
+    <div class="product-card">
+        <img src="flour.webp" alt="Flour">
+        <p>$1.50</p>
+        <button>Order Now</button>
+        <p>Flour</p>
+    </div>
+
+    <div class="product-card">
+        <img src="rice.webp" alt="Rice">
+        <p>$2.00</p>
+        <button>Order Now</button>
+        <p>Rice</p>
+    </div>
+    <div class="product-card">
+        <img src="butter.webp" alt="butter">
+        <p>$2.00</p>
+        <button>Order Now</button>
+        <p>butter</p>
+    </div>
+    <div class="product-card">
+        <img src="salt.webp" alt="salt">
+        <p>$2.00</p>
+        <button>Order Now</button>
+        <p>salt</p>
+    </div>
+    <div class="product-card">
+        <img src="jaam.jpg" alt="jam">
+        <p>$2.00</p>
+        <button>Order Now</button>
+        <p>jam</p>
+    </div>
+     <div class="product-card">
+        <img src="cream milk.webp" alt="cream milk">
+        <p>$2.00</p>
+        <button>Order Now</button>
+        <p>cream milk</p>
+    </div>
+    <div class="product-card">
+        <img src="bread.webp" alt="bread">
+        <p>$2.00</p>
+        <button>Order Now</button>
+        <p>bread</p>
+    </div>
+
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-buttons">
+        <a href="mailto:ansa59140@gmail.com" class="btn email">
+            <i class="fas fa-envelope"></i> Email
+        </a>
+
+        <a href="https://wa.me/03337918233" target="_blank" class="btn whatsapp">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+
+        <a href="#" class="btn instagram">
+            <i class="fab fa-instagram"></i> Instagram
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Glossary Grocery Shop | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
